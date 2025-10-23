@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>E-Shopping Cart</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="nav">
+            <div class="search_bdr">
+                <label for="search_fld_id" type="button" class="search_icon_bdr reset_cart_btn" title="Clear all items from cart">
+                    <div class="search_icon_box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="search_icon_svg">
+                            <path fill-rule="evenodd" d="M2.93 11.2c.072-4.96 4.146-8.95 9.149-8.95a9.16 9.16 0 0 1 7.814 4.357a.75.75 0 0 1-1.277.786a7.66 7.66 0 0 0-6.537-3.643c-4.185 0-7.575 3.328-7.648 7.448l.4-.397a.75.75 0 0 1 1.057 1.065l-1.68 1.666a.75.75 0 0 1-1.056 0l-1.68-1.666A.75.75 0 1 1 2.528 10.8zm16.856-.733a.75.75 0 0 1 1.055 0l1.686 1.666a.75.75 0 1 1-1.054 1.067l-.41-.405c-.07 4.965-4.161 8.955-9.18 8.955a9.2 9.2 0 0 1-7.842-4.356a.75.75 0 1 1 1.277-.788a7.7 7.7 0 0 0 6.565 3.644c4.206 0 7.61-3.333 7.68-7.453l-.408.403a.75.75 0 1 1-1.055-1.067z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                </label>
+                <div class="search_box">
+                    <p class="search_fld_cls view_cart_fld">Add an item to cart</p>
+                </div>
+                <label for="filter_tgl_id" type="button" class="search_icon_bdr view_cart_btn" title="View your cart">
+                    <div class="search_icon_box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="search_icon_svg">
+                            <path d="M2.237 2.288a.75.75 0 1 0-.474 1.423l.265.089c.676.225 1.124.376 1.453.529c.312.145.447.262.533.382s.155.284.194.626c.041.361.042.833.042 1.546v2.672c0 1.367 0 2.47.117 3.337c.12.9.38 1.658.982 2.26c.601.602 1.36.86 2.26.981c.866.117 1.969.117 3.336.117H18a.75.75 0 0 0 0-1.5h-7c-1.435 0-2.436-.002-3.192-.103c-.733-.099-1.122-.28-1.399-.556c-.235-.235-.4-.551-.506-1.091h10.12c.959 0 1.438 0 1.814-.248s.565-.688.943-1.57l.428-1c.81-1.89 1.215-2.834.77-3.508S18.506 6 16.45 6H5.745a9 9 0 0 0-.047-.833c-.055-.485-.176-.93-.467-1.333c-.291-.404-.675-.66-1.117-.865c-.417-.194-.946-.37-1.572-.58zM7.5 18a1.5 1.5 0 1 1 0 3a1.5 1.5 0 0 1 0-3m9 0a1.5 1.5 0 1 1 0 3a1.5 1.5 0 0 1 0-3" />
+                        </svg>
+                    </div>
+                </label>
+            </div>
+            <div class="filter_base">
+                <div class="filter_bcg">
+                    <div class="filter_bdr">
+                        <span class="filter_title cart_ttl_items">Your cart</span>
+                        <div class="filter_box cart_box"></div>
+                        <div class="cart_pymt_box">
+                            <span class="cart_pymt_lbl">Total:</span>
+                            <h4 class="cart_pymt_ttl">$500</h4>
+                        </div>
+                        <button type="button" class="card_pymt_atn">Pay Now</button>
+                    </div>
+                </div>
+            </div>
+            <input type="checkbox" name="filter_tgl_inp" id="filter_tgl_id" class="filter_tgl_cls">
+        </nav>
+        <div class="content">
+            <div class="catalog">
+                <div class="ctg_loader">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="ctg_spinner">
+                        <path d="M10.14,1.16a11,11,0,0,0-9,8.92A1.59,1.59,0,0,0,2.46,12,1.52,1.52,0,0,0,4.11,10.7a8,8,0,0,1,6.66-6.61A1.42,1.42,0,0,0,12,2.69h0A1.57,1.57,0,0,0,10.14,1.16Z">
+                            <animateTransform attributeName="transform" dur="0.75s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12" />
+                        </path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
+
